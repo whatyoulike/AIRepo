@@ -1,0 +1,21 @@
+{
+  "name": "stp-personal-loan-desktop",
+  "version": "1.0.0",
+  "description": "Desktop app simulating a 10-step STP personal loan journey with fintech integrations",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --check main.js && node --check renderer.js"
+  },
+  "keywords": [
+    "electron",
+    "fintech",
+    "loan",
+    "stp"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^31.2.0"
+  }
+}

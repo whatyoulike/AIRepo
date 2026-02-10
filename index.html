@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>STP Personal Loan Journey Simulator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <header>
+      <div>
+        <h1>Personal Loan STP Journey</h1>
+        <p>10-step no-touch origination flow with simulated fintech integrations.</p>
+      </div>
+      <div class="pill">Auto Decisioning Enabled</div>
+    </header>
+
+    <section class="progress-wrap">
+      <div id="stepCounter">Step 1 of 10</div>
+      <div class="progress-track">
+        <div id="progressBar" class="progress-bar"></div>
+      </div>
+    </section>
+
+    <section class="page-layout">
+      <aside>
+        <h2>Journey Map</h2>
+        <ol id="journeyList"></ol>
+      </aside>
+
+      <article>
+        <h2 id="pageTitle"></h2>
+        <p id="pageDesc"></p>
+
+        <div class="integration-card">
+          <div>
+            <h3>Fintech Integrations</h3>
+            <p id="integrationSummary"></p>
+          </div>
+          <button id="simulateBtn" type="button">Simulate Integration</button>
+        </div>
+
+        <div id="simulationPanel" class="simulation-panel hidden">
+          <h4>Live Simulation</h4>
+          <ul id="simulationLog"></ul>
+        </div>
+
+        <div id="decisionCard" class="decision-card hidden"></div>
+
+        <footer>
+          <button id="prevBtn" type="button">Previous</button>
+          <button id="nextBtn" type="button">Next</button>
+          <button id="restartBtn" type="button" class="ghost hidden">Restart Journey</button>
+        </footer>
+      </article>
+    </section>
+  </main>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

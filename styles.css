@@ -1,0 +1,184 @@
+:root {
+  --bg: #0b1220;
+  --card: #111a2e;
+  --card-alt: #1a2846;
+  --text: #e5eefc;
+  --muted: #9ab0d3;
+  --accent: #4ea2ff;
+  --success: #26c281;
+  --warning: #ffcb67;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #13213d 0%, var(--bg) 50%);
+  color: var(--text);
+  font-family: "Segoe UI", sans-serif;
+}
+
+.app-shell {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 1rem;
+}
+
+h1, h2, h3, h4, p {
+  margin-top: 0;
+}
+
+.pill {
+  background: rgba(38, 194, 129, 0.15);
+  border: 1px solid rgba(38, 194, 129, 0.4);
+  color: #8af0c6;
+  border-radius: 999px;
+  padding: 0.45rem 0.9rem;
+  font-size: 0.85rem;
+}
+
+.progress-wrap {
+  margin: 1rem 0 1.25rem;
+}
+
+#stepCounter {
+  color: var(--muted);
+  margin-bottom: 0.5rem;
+}
+
+.progress-track {
+  background: #1c2a49;
+  border-radius: 999px;
+  overflow: hidden;
+  height: 10px;
+}
+
+.progress-bar {
+  height: 100%;
+  width: 10%;
+  background: linear-gradient(90deg, #5ab4ff, var(--accent));
+  transition: width 250ms ease;
+}
+
+.page-layout {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 1rem;
+}
+
+aside,
+article {
+  background: rgba(17, 26, 46, 0.94);
+  border: 1px solid #203153;
+  border-radius: 14px;
+  padding: 1rem;
+}
+
+ol {
+  margin: 0;
+  padding-left: 1.25rem;
+  display: grid;
+  gap: 0.4rem;
+}
+
+li {
+  color: var(--muted);
+}
+
+li.active {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.integration-card {
+  margin: 1.2rem 0;
+  border: 1px solid #2a3f68;
+  border-radius: 10px;
+  background: var(--card-alt);
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.simulation-panel {
+  border: 1px solid #2a3f68;
+  border-radius: 10px;
+  background: #101b31;
+  padding: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+.simulation-panel ul {
+  margin: 0;
+  padding-left: 1.2rem;
+  display: grid;
+  gap: 0.4rem;
+}
+
+.decision-card {
+  border-radius: 12px;
+  padding: 1rem;
+  border: 1px solid transparent;
+  margin-bottom: 1rem;
+}
+
+.decision-card.approved {
+  background: rgba(38, 194, 129, 0.12);
+  border-color: rgba(38, 194, 129, 0.55);
+}
+
+.decision-card.review {
+  background: rgba(255, 203, 103, 0.12);
+  border-color: rgba(255, 203, 103, 0.55);
+}
+
+button {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.55rem 1rem;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+button:hover {
+  filter: brightness(1.1);
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+button.ghost {
+  background: transparent;
+  border: 1px solid #385380;
+}
+
+footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.6rem;
+}
+
+.hidden {
+  display: none;
+}
+
+@media (max-width: 1024px) {
+  .page-layout {
+    grid-template-columns: 1fr;
+  }
+}
